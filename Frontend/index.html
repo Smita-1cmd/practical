@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Manager</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Contact<span>Manager</span></h2>
+
+            <div class="nav-links">
+                <a href="{{ url_for('home') }}" class="active">Home</a>
+                <a href="{{ url_for('contact') }}">Add Contact</a>
+                <a href="{{ url_for('view') }}">View Records</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="home">
+        <div class="home-content">
+
+            <span class="welcome-text">WELCOME TO CONTACT MANAGER</span>
+
+            <h1>
+                Manage Your Contacts
+                <span>In One Place.</span>
+            </h1>
+
+            <p>
+                Keep all your important contact details organized.
+                Add new contacts, view your records and update information
+                easily with a simple contact management system.
+            </p>
+
+            <div class="home-buttons">
+                <a href="{{ url_for('contact') }}" class="primary-btn">
+                    Add New Contact <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="{{ url_for('view') }}" class="secondary-btn">
+                    View Records
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+
+</html>
